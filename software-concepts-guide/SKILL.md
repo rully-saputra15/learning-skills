@@ -3,7 +3,7 @@ name: software-concepts-guide
 description: Guide to understanding software engineering concepts and technical decisions using 5th-grade language and real-world analogies. Use proactively whenever the user asks "what is X", "explain X", "I don't understand X", "how does X work", "what does X mean", "why should I use X", "X vs Y", "when should I use X", "what are the trade-offs", or mentions confusion about any technical topic — including APIs, databases, algorithms, design patterns, cloud, networking, security, DevOps, Git, data structures, programming paradigms, testing, architecture, and all software engineering concepts. Also activates for technical decision-making: choosing between technologies, understanding trade-offs, and evaluating architectural options. All explanations use simple, everyday words a 10-year-old could follow while keeping the technical concepts fully accurate.
 license: MIT
 metadata:
-  author: rully-saputra
+  author: rully-saputra15
   version: "1.0"
 ---
 

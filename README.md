@@ -12,16 +12,16 @@ A collection of reusable [Agent Skills](https://agentskills.io/specification) fo
 
 ```bash
 # Install all skills
-npx skills add rully-saputra/agent-skills --all
+npx skills add rully-saputra15/agent-skills --all
 
 # Install a specific skill
-npx skills add rully-saputra/agent-skills --skill software-concepts-guide
+npx skills add rully-saputra15/agent-skills --skill software-concepts-guide
 
 # Install globally (available across all projects)
-npx skills add -g rully-saputra/agent-skills --skill software-concepts-guide
+npx skills add -g rully-saputra15/agent-skills --skill software-concepts-guide
 
 # List available skills without installing
-npx skills add rully-saputra/agent-skills --list
+npx skills add rully-saputra15/agent-skills --list
 ```
 
 ## Adding a New Skill
