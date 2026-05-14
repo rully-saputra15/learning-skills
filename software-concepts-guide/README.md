@@ -16,10 +16,10 @@ Covers 130+ concepts across 10 categories: data structures, algorithms, networki
 
 ```bash
 # Install this skill globally
-npx skills add -g rully-saputra15/agent-skills --skill software-concepts-guide
+npx skills add -g rully-saputra15/learning-skills --skill software-concepts-guide
 
 # Install in current project only
-npx skills add rully-saputra15/agent-skills --skill software-concepts-guide
+npx skills add rully-saputra15/learning-skills --skill software-concepts-guide
 ```
 
 ## When It Activates
